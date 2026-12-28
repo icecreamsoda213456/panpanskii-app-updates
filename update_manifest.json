@@ -1,16 +1,14 @@
 {
-  "version": "1.0.17",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/icecreamsoda213456/panpanskii-app-updates/releases/download/v1.0.17/app-release.apk",
-  "title": "Panpanskii Christmas Edition",
-  "message": "Merry Christmas! Our space has festive lights, snowfall, and a winter garden with new flowers to grow together.",
+  "version": "1.0.18",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/icecreamsoda213456/panpanskii-app-updates/releases/download/v1.0.18/app-release.apk",
+  "title": "Panpanskii | Welcome 2027",
+  "message": "Start 2027 together with shared savings and daily reflections.",
   "changes": [
-    "Christmas colors, parols, garlands, snowfall, and snowy buttons across the app",
-    "Pippa and Kebo wear Santa hats on Home",
-    "Snowmen, candy canes, and gifts in Cozy Garden and Our Blooms",
-    "Grow and harvest Lavender, Poinsettia, Daisy, Bluebell, and Hydrangea",
-    "Choose your next seed with illustrated previews of each flower"
+    "Welcome 2027 theme across the app",
+    "Ipon ni Panpan at Chanchan: track weekly contributions toward one shared PHP 25,000 goal",
+    "One Minute with God: share daily reflections, revisit past entries and use a 60-second prayer timer"
   ],
   "forceUpdate": false,
-  "sha256": "7AC36969AEE43D6DF22F5B07A5EC6916A8014243ACD46E15108F95E5D199C239"
+  "sha256": "E698B308F943B556C7403FFEDFD3F01EEE0CD9F7D59311580937C522BDC14EF7"
 }
